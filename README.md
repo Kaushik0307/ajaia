@@ -228,9 +228,13 @@ below.
 
 ## Additional Docs
 
+- [START_HERE.md](./START_HERE.md) — **read first**; orientation for any human or AI tool.
+- [PROJECT_GUIDE.md](./PROJECT_GUIDE.md) — the deep explainer: every layer/file, request lifecycle, feature data flows, glossary.
 - [ARCHITECTURE.md](./ARCHITECTURE.md) — design decisions, tradeoffs, folder organization, database.
 - [AI_WORKFLOW.md](./AI_WORKFLOW.md) — AI tools used, where they helped, what was rejected, how correctness was verified.
+- [DEPLOYMENT.md](./DEPLOYMENT.md) — click-by-click guide to make the app live (GitHub → Render → Vercel).
 - [SUBMISSION.md](./SUBMISSION.md) — completed / partial / future improvements.
 - [TESTING.md](./TESTING.md) — how to run tests + manual testing checklist.
 - [KNOWN_LIMITATIONS.md](./KNOWN_LIMITATIONS.md) — intentionally deprioritized scope.
+- [PROJECT_AUDIT.md](./PROJECT_AUDIT.md) — full pre-submission QA audit + scorecard + 30 interview Q&A.
 - [VIDEO_SCRIPT.md](./VIDEO_SCRIPT.md) — 5-minute walkthrough script.
